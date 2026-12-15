@@ -1,5 +1,7 @@
 # Job-Fit Assessment Agent — V1
 
+[Launch Live Application](https://jaydeep-job-fit-agent.streamlit.app/)
+
 An educational AI agent prototype demonstrating evidence-based
 job-fit assessment through a Streamlit web application.
 
